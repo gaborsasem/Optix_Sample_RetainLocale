@@ -1,0 +1,8 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: RetainedLocale
+  Id: g=b8848631300a23ea551ca237f4416c31
+  Type: BaseDataVariableType
+  DataType: LocaleId
+  Value: "0"

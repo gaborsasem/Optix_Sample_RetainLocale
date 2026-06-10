@@ -1,0 +1,20 @@
+Name: Translations
+Type: TranslationsCategoryFolder
+Children:
+- Name: LocalizationDictionary1
+  Type: LocalizationDictionary
+  DataType: String
+  ValueRank: OneOrMoreDimensions
+  ArrayDimensions: [0,0]
+  Value: 
+   {
+    "Type": 12,
+    "Dimensions": [5,4],
+    "Body": [
+     "","en-US","it-IT","es-ES",
+     "Hello!","Hello!","Ciao!","¡Hola!",
+     "La Localizzazione attuale è: {0}","Current Locale: {0}","La Localizzazione attuale è: {0}","La localización actual es: {0}",
+     "Restart Runtime","Restart Runtime","Riavvia il Runtime","Reinicia el Runtime",
+     "InfoText","NOTES:\n\n- Requires 1 retentivity storage token, if not already in use.\n- This approach can also be used for language retentivity only; however, using locale retentivity is recommended, as it also allows management of other localized resources such as date/time formats, native virtual keyboards, and decimal or thousand separators.\n- This approach centralizes localization management across all sessions and is limited to this specific behavior.","NOTE:\n\n- Richiede 1 token per l’archiviazione della ritentività, se non già in uso.\n- Questo approccio può essere utilizzato anche solo per la ritentività della lingua; tuttavia, è consigliato utilizzare la ritentività della localizzazione completa, poiché consente anche la gestione di altre risorse localizzate come formati data/ora, tastiere virtuali native e separatori decimali o delle migliaia.\n- Questo approccio centralizza la gestione della localizzazione tra tutte le sessioni ed è limitato a questo specifico comportamento.","NOTAS:\n\n- Requiere 1 token para el almacenamiento de la retentividad, si aún no está en uso.\n- Este enfoque también puede utilizarse únicamente para la retentividad del idioma; sin embargo, se recomienda utilizar la retentividad de la configuración regional completa, ya que también permite gestionar otros recursos localizados, como formatos de fecha/hora, teclados virtuales nativos y separadores decimales o de miles.\n- Este enfoque centraliza la gestión de la localización en todas las sesiones y se limita a este comportamiento específico."
+    ]
+   }
